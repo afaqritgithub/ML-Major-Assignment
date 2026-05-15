@@ -1,0 +1,4 @@
+dataset,best_pipeline,best_regularizer,baseline_pr_auc,baseline_f1,best_cv_pr_auc,best_cv_f1,positive_ratio
+epileptic_seizure_recognition,pipeline_b,elasticnet,0.9483125927413811,0.8660508083140878,0.9580385838257698,0.851137735369125,0.2
+beed,pipeline_b,elasticnet,0.9986669285392775,0.984271523178808,0.99900487032336,0.9858292526259325,0.75
+chbmit_processed,pipeline_b,l1,0.627284092322764,0.5467497773820125,0.6158208920016882,0.5520059568756516,0.5

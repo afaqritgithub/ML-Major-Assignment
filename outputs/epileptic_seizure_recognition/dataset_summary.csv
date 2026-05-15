@@ -1,0 +1,2 @@
+dataset,samples,features,positive_count,negative_count,positive_ratio,feature_type,sequence_layout,n_channels,timesteps,source_url,notes,mapping
+epileptic_seizure_recognition,11500,178,2300,9200,0.2,windowed_time_series,True,1,178,https://www.kaggle.com/datasets/harunshimanto/epileptic-seizure-recognition,Binary mapping uses y == 1 as seizure and all other classes as non-seizure.,y == 1

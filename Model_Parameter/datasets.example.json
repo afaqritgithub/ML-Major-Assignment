@@ -1,0 +1,31 @@
+{
+  "datasets": [
+    {
+      "name": "epileptic_seizure_recognition",
+      "kind": "epileptic_seizure_recognition",
+      "path": "data/epileptic_seizure_recognition/Epileptic Seizure Recognition.csv",
+      "source_url": "https://www.kaggle.com/datasets/harunshimanto/epileptic-seizure-recognition",
+      "feature_type": "windowed_time_series",
+      "notes": "Binary mapping uses y == 1 as seizure and all other classes as non-seizure."
+    },
+    {
+      "name": "beed",
+      "kind": "beed",
+      "path": "data/beed/BEED_Data.csv",
+      "source_url": "https://archive.ics.uci.edu/dataset/1134",
+      "feature_type": "multivariate_tabular",
+      "notes": "If BEED y has four classes, y != 0 is mapped to seizure-positive."
+    },
+    {
+      "name": "chbmit_processed",
+      "kind": "chbmit_processed",
+      "path": "data/chbmit",
+      "source_url": "https://ieee-dataport.org/open-access/preprocessed-chb-mit-scalp-eeg-database",
+      "feature_type": "multichannel_time_series",
+      "n_channels": 23,
+      "timesteps": 1,
+      "notes": "IEEE DataPort preprocessed CHB-MIT export with paired *_seizures.csv and *_noseizures.csv files; labels are inferred from filenames.",
+      "max_samples": 12000
+    }
+  ]
+}

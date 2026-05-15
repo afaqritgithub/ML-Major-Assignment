@@ -1,0 +1,2 @@
+dataset,samples,features,positive_count,negative_count,positive_ratio,feature_type,sequence_layout,n_channels,timesteps,source_url,notes,mapping
+beed,8000,16,6000,2000,0.75,multivariate_tabular,False,16,1,https://archive.ics.uci.edu/dataset/1134,"If BEED y has four classes, y != 0 is mapped to seizure-positive.",y != 0

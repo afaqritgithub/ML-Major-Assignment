@@ -1,0 +1,2 @@
+dataset,samples,features,positive_count,negative_count,positive_ratio,feature_type,sequence_layout,n_channels,timesteps,source_url,notes,mapping
+chbmit_processed,12000,96,6000,6000,0.5,multichannel_time_series,True,23,4,https://physionet.org/content/chbmit/1.0.0/,Directory-based CHB-MIT export with paired *_seizures.csv and *_noseizures.csv files; labels are inferred from filenames.,filename contains _seizures
